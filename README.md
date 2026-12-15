@@ -2,7 +2,9 @@
 
 What makes customers write a negative review? This project cleans **62,742 Chinese product reviews** in 10 categories, loads them into a relational database, answers 10 business questions with SQL, and turns the results into recommendations.
 
-**Tools:** Python (pandas, jieba), SQL (SQLite / MySQL), Matplotlib, Tableau-ready exports
+**Tools:** Python (pandas, jieba), SQL (SQLite / MySQL), Matplotlib, Tableau
+
+**Interactive dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/wang.yinuo7564/viz/ChineseReviewInsights/Overview)
 
 **Full findings:** [reports/insights.md](reports/insights.md)
 
