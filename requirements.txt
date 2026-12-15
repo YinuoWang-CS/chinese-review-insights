@@ -1,0 +1,4 @@
+pandas>=2.0
+jieba>=0.42
+matplotlib>=3.7
+pymysql>=1.1  # only needed to load the data into MySQL

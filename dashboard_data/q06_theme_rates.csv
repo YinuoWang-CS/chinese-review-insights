@@ -1,0 +1,131 @@
+category,theme,neg_mention_pct,pos_mention_pct,lift_pp
+Books,Delivery & packaging,6.8,2.3,4.5
+Books,Product quality,5.4,4.3,1.1
+Books,Authenticity,0.3,0.2,0.1
+Books,Customer service,5.2,3.0,2.2
+Books,Price & value,7.2,5.6,1.6
+Books,Size & fit,1.7,1.2,0.5
+Books,Freshness & taste,2.3,2.5,-0.1
+Books,Room & facilities,0.4,2.6,-2.2
+Books,Speed & battery,1.1,1.3,-0.2
+Books,Scalp effect,0.3,0.4,-0.1
+Books,Content & print,22.3,21.5,0.9
+Books,Installation,0.3,0.1,0.2
+Books,Brand trust,0.3,0.5,-0.2
+Tablets,Delivery & packaging,15.9,17.5,-1.6
+Tablets,Product quality,10.2,6.7,3.5
+Tablets,Authenticity,2.1,1.4,0.7
+Tablets,Customer service,22.9,4.3,18.6
+Tablets,Price & value,13.3,13.1,0.3
+Tablets,Size & fit,1.5,1.6,-0.1
+Tablets,Freshness & taste,2.1,0.2,1.9
+Tablets,Room & facilities,0.1,0.1,0.1
+Tablets,Speed & battery,12.6,15.8,-3.2
+Tablets,Scalp effect,0.0,0.0,0.0
+Tablets,Content & print,0.2,0.1,0.1
+Tablets,Installation,0.8,0.5,0.4
+Tablets,Brand trust,0.8,0.3,0.5
+Phones,Delivery & packaging,0.2,0.2,0.0
+Phones,Product quality,24.6,6.8,17.8
+Phones,Authenticity,0.5,0.4,0.1
+Phones,Customer service,9.8,1.6,8.2
+Phones,Price & value,6.6,14.3,-7.7
+Phones,Size & fit,12.3,2.0,10.4
+Phones,Freshness & taste,3.5,1.0,2.4
+Phones,Room & facilities,0.1,0.2,-0.1
+Phones,Speed & battery,28.8,17.1,11.7
+Phones,Scalp effect,0.0,0.1,-0.1
+Phones,Content & print,1.6,2.3,-0.8
+Phones,Installation,1.1,1.0,0.1
+Phones,Brand trust,0.7,0.1,0.6
+Computers,Delivery & packaging,7.4,10.7,-3.2
+Computers,Product quality,4.0,6.1,-2.1
+Computers,Authenticity,0.5,1.0,-0.5
+Computers,Customer service,8.3,5.5,2.8
+Computers,Price & value,9.0,37.6,-28.6
+Computers,Size & fit,4.8,1.6,3.2
+Computers,Freshness & taste,1.4,0.4,1.1
+Computers,Room & facilities,0.1,0.3,-0.2
+Computers,Speed & battery,16.2,24.1,-7.9
+Computers,Scalp effect,0.0,0.0,0.0
+Computers,Content & print,0.3,0.2,0.1
+Computers,Installation,8.5,6.0,2.5
+Computers,Brand trust,0.0,0.0,0.0
+Water heaters,Delivery & packaging,31.0,21.0,10.0
+Water heaters,Product quality,15.0,9.8,5.2
+Water heaters,Authenticity,2.0,6.6,-4.6
+Water heaters,Customer service,38.0,27.6,10.4
+Water heaters,Price & value,36.0,7.0,29.0
+Water heaters,Size & fit,1.0,0.0,1.0
+Water heaters,Freshness & taste,2.0,0.0,2.0
+Water heaters,Room & facilities,1.0,0.0,1.0
+Water heaters,Speed & battery,6.0,3.6,2.4
+Water heaters,Scalp effect,0.0,0.0,0.0
+Water heaters,Content & print,0.0,0.0,0.0
+Water heaters,Installation,57.0,34.0,23.0
+Water heaters,Brand trust,1.0,0.0,1.0
+Fruit,Delivery & packaging,16.1,39.1,-23.0
+Fruit,Product quality,9.5,6.9,2.6
+Fruit,Authenticity,0.6,0.5,0.1
+Fruit,Customer service,7.3,7.9,-0.6
+Fruit,Price & value,10.3,13.6,-3.3
+Fruit,Size & fit,6.3,1.9,4.4
+Fruit,Freshness & taste,36.9,35.0,1.9
+Fruit,Room & facilities,0.0,0.2,-0.1
+Fruit,Speed & battery,1.2,6.9,-5.8
+Fruit,Scalp effect,0.1,0.0,0.1
+Fruit,Content & print,0.0,0.1,-0.1
+Fruit,Installation,0.3,1.8,-1.4
+Fruit,Brand trust,2.3,0.1,2.2
+Mengniu dairy,Delivery & packaging,1.8,6.3,-4.4
+Mengniu dairy,Product quality,2.2,1.1,1.1
+Mengniu dairy,Authenticity,0.3,0.2,0.1
+Mengniu dairy,Customer service,1.3,3.5,-2.2
+Mengniu dairy,Price & value,1.5,3.4,-1.9
+Mengniu dairy,Size & fit,0.0,0.0,0.0
+Mengniu dairy,Freshness & taste,5.9,6.4,-0.5
+Mengniu dairy,Room & facilities,1.3,2.6,-1.4
+Mengniu dairy,Speed & battery,0.2,0.2,-0.0
+Mengniu dairy,Scalp effect,0.1,0.0,0.1
+Mengniu dairy,Content & print,0.5,0.3,0.2
+Mengniu dairy,Installation,0.0,0.3,-0.3
+Mengniu dairy,Brand trust,18.4,1.2,17.2
+Shampoo,Delivery & packaging,22.6,36.5,-13.8
+Shampoo,Product quality,4.0,5.9,-2.0
+Shampoo,Authenticity,23.8,10.3,13.4
+Shampoo,Customer service,10.2,6.8,3.5
+Shampoo,Price & value,12.0,21.1,-9.1
+Shampoo,Size & fit,0.7,0.3,0.4
+Shampoo,Freshness & taste,7.2,9.3,-2.0
+Shampoo,Room & facilities,0.0,0.2,-0.1
+Shampoo,Speed & battery,1.0,7.3,-6.3
+Shampoo,Scalp effect,21.5,3.5,18.0
+Shampoo,Content & print,0.2,0.4,-0.2
+Shampoo,Installation,0.5,1.9,-1.4
+Shampoo,Brand trust,0.8,0.1,0.7
+Clothing,Delivery & packaging,13.6,21.9,-8.3
+Clothing,Product quality,21.4,47.4,-26.0
+Clothing,Authenticity,2.6,1.5,1.2
+Clothing,Customer service,11.8,14.7,-2.9
+Clothing,Price & value,6.4,12.3,-5.9
+Clothing,Size & fit,9.9,8.5,1.3
+Clothing,Freshness & taste,3.5,0.3,3.2
+Clothing,Room & facilities,0.0,0.0,0.0
+Clothing,Speed & battery,1.4,3.5,-2.1
+Clothing,Scalp effect,0.2,0.0,0.2
+Clothing,Content & print,0.0,0.0,-0.0
+Clothing,Installation,0.1,0.1,0.0
+Clothing,Brand trust,0.8,0.5,0.3
+Hotels,Delivery & packaging,0.3,0.2,0.1
+Hotels,Product quality,5.2,3.5,1.8
+Hotels,Authenticity,0.2,0.6,-0.4
+Hotels,Customer service,46.2,52.3,-6.1
+Hotels,Price & value,20.2,30.4,-10.2
+Hotels,Size & fit,3.6,3.4,0.1
+Hotels,Freshness & taste,7.8,5.7,2.1
+Hotels,Room & facilities,66.8,73.8,-7.0
+Hotels,Speed & battery,1.9,3.9,-2.0
+Hotels,Scalp effect,0.5,0.1,0.4
+Hotels,Content & print,0.3,0.5,-0.2
+Hotels,Installation,0.8,0.5,0.3
+Hotels,Brand trust,0.3,0.0,0.3

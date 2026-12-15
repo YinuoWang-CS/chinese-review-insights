@@ -1,0 +1,6 @@
+step,reviews,removed
+Raw reviews,62774,0
+Has review text,62773,1
+No duplicates in a category,62751,22
+No conflicting labels,62749,2
+At least 2 content characters,62742,7

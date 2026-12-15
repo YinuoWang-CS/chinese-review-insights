@@ -1,0 +1,11 @@
+category,repeated_punct_pct,repeated_chars_pct,fullwidth_alnum_pct,short_review_pct
+Mengniu dairy,11.9,0.5,0.0,0.6
+Books,11.5,0.2,0.3,0.0
+Hotels,8.3,0.3,0.9,0.5
+Computers,7.3,0.3,0.6,0.0
+Shampoo,6.7,0.7,0.0,0.0
+Tablets,6.6,0.7,0.0,0.3
+Fruit,5.9,0.7,0.0,0.0
+Phones,5.8,0.2,1.3,1.4
+Clothing,4.8,0.6,0.0,0.0
+Water heaters,3.7,0.2,0.2,4.7
